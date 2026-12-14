@@ -1,57 +1,95 @@
-![GitHub Banner](https://github.com/Ansarhansi/Ansarhansi/blob/main/github.jpg)
-
-<h1 align="center">Hi 👋, I'm Mohammed Ansar Hansi</h1>
-<h3 align="center">A passionate Frontend Developer focused on building performant, accessible, and impactful web apps.</h3>
-
-<img align="right" alt="Coding GIF" width="400" src="https://media2.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.webp" />
-
----
-
-### 🧑‍💻 About Me
-
-- 🎓 Computer Science background with deep interest in **UI/UX, frontend engineering**, and building scalable systems.
-- 💼 Experienced in building full-stack projects using **React, Node.js, MongoDB, PostgreSQL, and Tailwind CSS**.
-- 🧠 Completed hands-on training at **X-Workz**, gaining professional experience in REST API design, modular JavaScript, and database-driven applications.
-- 🌱 Currently exploring **Advanced React Patterns, Flutter Animations**, and **Machine Learning with Python**.
-- 🔗 Portfolio: https://ansarhansi-portfolio.surge.sh/
-
-📬 **ansarhansi29@gmail.com**
- 
-
-🛠️ Tech Stack
-
-**Languages & Frameworks**  
-`HTML` • `CSS` • `JavaScript` • `TypeScript` • `Python` • `Java` • `Node.js` • `React.js` • `Next.js` • `Express` • `Flutter`
-
-**Databases & Backend**  
-`MongoDB` • `MySQL` • `PostgreSQL` • `Firebase` • `REST APIs`
-
-**Tools & Libraries**  
-`Tailwind CSS` • `Framer Motion` • `Chart.js` • `Redux` • `Zustand` • `JWT` • `Git & GitHub` • `Postman` • `Figma` • `Render` • `Vercel`
-
----
-
-### 📊 GitHub Stats
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ansarhansi&show_icons=true&theme=react&count_private=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ansarhansi&layout=compact&theme=react" height="160" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ansarhansi&theme=react" height="160" />
+
+# Mohammed Ansar Hansi
+
+### Software Engineer | Full Stack Developer
+
+Building modern web applications with a focus on clean architecture, usability, and performance.
+
+<br/>
+
+<a href="https://linkedin.com/in/ansarhansi">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:ansarhansi29@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/Ansarhansi">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
+
 </div>
 
 ---
 
-### 🌐 Connect With Me
+### About
 
-<p align="center">
-  <a href="https://linkedin.com/in/ansarhansi"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin" /></a>
-  <a href="https://twitter.com/ansarhansi"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter" /></a>
-  <a href="https://github.com/Ansarhansi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" /></a>
-  <a href="https://www.hackerrank.com/ansarhansi29"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=HackerRank" /></a>
-  <a href="https://kaggle.com/ansarhansi29"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle" /></a>
-</p>
+I'm a Software Engineer interested in building reliable, scalable, and user-focused software.
+
+My work primarily involves frontend development, backend engineering, and database-driven applications. I enjoy understanding how systems work, solving engineering problems, and turning ideas into practical solutions.
+
+Currently working with React, TypeScript, Java, Spring Boot, and SQL.
 
 ---
 
-> *"Driven by curiosity, refined by code. I strive to build applications that are fast, accessible, and user-friendly."*  
-> – Ansar Hansi  whtehr features project is neccasry insted in that add 2 most difficuly and more attrcative app that in features i can built
+### Tech Stack
+
+**Languages**
+
+Java · JavaScript · TypeScript · Python · SQL
+
+**Frontend**
+
+React · HTML5 · CSS3 · Bootstrap · Tailwind CSS
+
+**Backend**
+
+Spring Boot · Spring MVC · Node.js · Express.js · REST APIs
+
+**Databases**
+
+Oracle SQL · MySQL · PostgreSQL · MongoDB
+
+**Tools**
+
+Git · GitHub · Postman · VS Code · Maven
+
+---
+
+### Selected Projects
+
+**DevFlow** — Engineering Management Platform
+
+A collaborative platform for managing software projects, development workflows, tasks, and team activities.
+
+`React` `TypeScript` `Spring Boot` `PostgreSQL`
+
+**DocuMind AI** — Intelligent Document Platform
+
+An AI-powered platform for document processing, semantic search, summarization, and conversational document interaction.
+
+`React` `TypeScript` `Python` `Spring Boot` `PostgreSQL`
+
+---
+
+### GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ansarhansi&show_icons=true&hide_border=true&theme=transparent" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansarhansi&layout=compact&hide_border=true&theme=transparent" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Ansarhansi&hide_border=true&theme=transparent" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Building. Learning. Improving.**
+
+</div>
