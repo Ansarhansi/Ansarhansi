@@ -1,6 +1,6 @@
 <div align="center">
 
-![GitHub Banner](https://github.com/Ansarhansi/Ansarhansi/blob/main/github.jpg)
+<img src="./banner.jpg" width="100%" alt="Mohammed Ansar Hansi, Software Engineer and Full Stack Developer" />
 
 <br/><br/>
 
