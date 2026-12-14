@@ -1,77 +1,92 @@
 <div align="center">
 
-<img src="./banner.jpg" width="100%" alt="Mohammed Ansar Hansi | Software Engineer" />
+<img src="./banner.jpg" width="100%" alt="Mohammed Ansar Hansi, Software Engineer and Full Stack Developer" />
 
 <br/><br/>
 
-<a href="https://linkedin.com/in/ansarhansi"><img src="https://img.shields.io/badge/LINKEDIN-4F8A7B?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:ansarhansi29@gmail.com"><img src="https://img.shields.io/badge/EMAIL-4F8A7B?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/Ansarhansi?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-263331?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://linkedin.com/in/ansarhansi"><img src="https://img.shields.io/badge/LinkedIn-4F8A7B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ansarhansi29@gmail.com"><img src="https://img.shields.io/badge/Email-4F8A7B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/Ansarhansi?tab=repositories"><img src="https://img.shields.io/badge/Repositories-263331?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 
 <br/><br/>
 
-**Software Engineer building modern applications, scalable systems and intelligent digital experiences.**
+**I build full stack applications with clean interfaces, reliable APIs and a growing focus on AI.**
 
 </div>
 
 ---
 
-## About
+## 👨‍💻 About Me
 
-Software Engineer at **Intelliclouds Systems**, focused on frontend engineering and full-stack application development.
-
-Interested in clean architecture, thoughtful UI/UX, backend systems and practical AI integration.
+- 💼 Software Engineer at **Intelliclouds Systems**, focused on frontend development and modern application engineering
+- 🧩 Interested in scalable software, intelligent applications and smooth user experiences
+- 🌱 Exploring Generative AI, RAG and system design
+- 📫 Reach me at **ansarhansi29@gmail.com**
 
 ---
 
-## Technologies
+## 🧰 Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,js,ts,python,react,html,css,bootstrap,nodejs,mysql,postgres,mongodb,git,github,vscode,docker&perline=9" />
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=java,python,js,ts" alt="Java, Python, JavaScript, TypeScript" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,html,css,bootstrap" alt="React, HTML, CSS, Bootstrap" />
+
+**Backend and Databases**
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs,mysql,postgres,mongodb" alt="Spring, Node.js, MySQL, PostgreSQL, MongoDB" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker" alt="Git, GitHub, VS Code, Docker" />
 
 </div>
 
 ---
 
-## Selected Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### EchoLife AI
+### 🧠 EchoLife AI
 
-A digital memory platform for preserving, organizing and interacting with personal memories.
+A digital memory platform to preserve, organize and interact with personal memories.
 
 `React` `TypeScript` `AI`
 
 </td>
 <td width="50%" valign="top">
 
-### DevFlow
+### ⚙️ DevFlow
 
-A collaborative engineering platform for project management, sprint planning and development workflows.
+An engineering management platform for collaboration, task tracking and development workflows.
 
-`Spring Boot` `React` `PostgreSQL`
+`Spring Boot` `System Design` `Real-time`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### DocuMind AI
+### 📄 DocuMind AI
 
-An intelligent document platform for AI-powered search, summarization and conversational document analysis.
+An intelligent document platform with AI search, summarization and conversational analysis.
 
-`Python` `RAG` `React`
+`Generative AI` `RAG` `Semantic Search`
 
 </td>
 <td width="50%" valign="top">
 
-### ExamVision
+### 📝 ExamVision
 
-A digital examination platform designed to simplify assessment management and online examination workflows.
+An online examination platform that streamlines digital assessment workflows.
 
 `React` `Node.js` `MongoDB`
 
@@ -81,32 +96,27 @@ A digital examination platform designed to simplify assessment management and on
 
 ---
 
-## Areas of Interest
+## 🤖 Currently Exploring
 
-`Full Stack Development` · `System Design` · `Generative AI` · `LLM Integration` · `RAG` · `API Architecture` · `Database Design`
+| AI | Engineering |
+| :--- | :--- |
+| Generative AI and LLM integration | Scalable REST API architecture |
+| Retrieval-Augmented Generation (RAG) | System design |
+| AI-powered document processing | Backend engineering |
+| Semantic search and vector databases | |
 
 ---
 
-## GitHub Insights
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ansarhansi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4F8A7B&icon_color=4F8A7B&text_color=C9D1D9" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansarhansi&layout=compact&hide_border=true&bg_color=0D1117&title_color=4F8A7B&text_color=C9D1D9" />
+<img width="80%" src="https://streak-stats.demolab.com?user=Ansarhansi&hide_border=true&background=00000000&ring=4F8A7B&fire=4F8A7B&currStreakLabel=4F8A7B&sideLabels=7D8F8B&sideNums=4F8A7B&currStreakNum=4F8A7B&dates=7D8F8B" alt="GitHub streak" />
 
 <br/><br/>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=Ansarhansi&hide_border=true&background=0D1117&ring=4F8A7B&fire=4F8A7B&currStreakLabel=4F8A7B&sideLabels=C9D1D9&sideNums=C9D1D9&currStreakNum=C9D1D9&dates=7D8F8B" />
+### Building what's next.
 
-</div>
-
----
-
-<div align="center">
-
-**Thanks for visiting.**
-
-*Design with purpose. Engineer with precision.*
+*Code · Create · Innovate*
 
 </div>
