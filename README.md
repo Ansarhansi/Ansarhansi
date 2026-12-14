@@ -2,22 +2,77 @@
 
 <img src="./banner.jpg" width="100%" alt="Mohammed Ansar Hansi, Software Engineer and Full Stack Developer" />
 
-**I build full stack applications with clean interfaces and reliable APIs, with a growing focus on AI.**
+<br/><br/>
 
 <a href="https://linkedin.com/in/ansarhansi"><img src="https://img.shields.io/badge/LinkedIn-4F8A7B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:ansarhansi29@gmail.com"><img src="https://img.shields.io/badge/Email-263331?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/Ansarhansi?tab=repositories"><img src="https://img.shields.io/badge/Repositories-4F8A7B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 
-<br/><br/>
+</div>
 
-<img src="https://skillicons.dev/icons?i=java,spring,react,ts,js,html,css,bootstrap,nodejs,python,mysql,postgres,mongodb,git,github,vscode,docker&perline=9" alt="Java, Spring, React, TypeScript, JavaScript, HTML, CSS, Bootstrap, Node.js, Python, MySQL, PostgreSQL, MongoDB, Git, GitHub, VS Code, Docker" />
+## About
+
+I'm a software engineer who builds full stack applications, from responsive React interfaces to Java and Spring Boot APIs. I care about clean code, clear design and software that is easy to use. I'm currently exploring Generative AI and Retrieval-Augmented Generation (RAG).
+
+## Tech Stack
+
+<div align="center">
+
+| Area | Technologies |
+| :---: | :---: |
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,python,js,ts" alt="Java, Python, JavaScript, TypeScript" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css,bootstrap" alt="React, HTML, CSS, Bootstrap" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=spring,nodejs" alt="Spring, Node.js" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="MySQL, PostgreSQL, MongoDB" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" alt="Git, GitHub, VS Code, Docker" /> |
 
 </div>
 
 ## Featured Projects
 
-| Project | What it does | Focus |
-| :--- | :--- | :--- |
-| **EchoLife AI** | Preserves and organizes personal memories | React, TypeScript, AI |
-| **DevFlow** | Tracks team tasks and development workflows | Spring Boot, System Design |
-| **DocuMind AI** | Searches and summarizes documents | RAG, Semantic Search |
-| **ExamVision** | Runs online examinations | React, Node.js, MongoDB |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### EchoLife AI
+A digital memory platform to preserve, organize and interact with personal memories.
+
+`React` `TypeScript` `AI`
+
+</td>
+<td width="50%" valign="top">
+
+### DevFlow
+An engineering management platform for collaboration, task tracking and development workflows.
+
+`Spring Boot` `System Design` `Real-time`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### DocuMind AI
+A document platform with AI-powered search, summarization and conversational analysis.
+
+`Generative AI` `RAG` `Semantic Search`
+
+</td>
+<td width="50%" valign="top">
+
+### ExamVision
+An online examination platform that streamlines digital assessment workflows.
+
+`React` `Node.js` `MongoDB`
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<br/>
+
+**Open to connecting on software engineering and full stack work.**
+
+</div>
